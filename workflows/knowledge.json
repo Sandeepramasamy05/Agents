@@ -1,0 +1,18 @@
+[
+  {
+    "topic": "Augmented LLM",
+    "content": "The basic building block of agentic systems is an LLM enhanced with retrieval, tools, and memory. Models actively write search queries, pick tools, and save/recall state."
+  },
+  {
+    "topic": "Prompt Chaining",
+    "content": "Decomposes a task into sequential LLM calls where each step processes the previous output, with programmatic gates checking intermediate outputs before continuing."
+  },
+  {
+    "topic": "Routing",
+    "content": "Classifies an incoming input and directs it to a specialized downstream prompt, toolset, and model tier for separation of concerns and lower latency."
+  },
+  {
+    "topic": "Orchestrator-Workers",
+    "content": "A central orchestrator LLM dynamically breaks a complex task into subtasks, dispatches parallel worker LLMs with focused tools, and synthesizes their outputs."
+  }
+]

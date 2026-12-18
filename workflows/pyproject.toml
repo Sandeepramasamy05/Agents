@@ -1,0 +1,3 @@
+[tool.pyrefly]
+python-interpreter-path = "C:/Users/sande/AppData/Local/Python/pythoncore-3.14-64/python.exe"
+search-path = ["."]
